@@ -13,8 +13,8 @@ test('deve logar com sucesso', async ({page}) =>{
 
     await page.locator('button[type="submit"]').click()
 
-    const title = page.locator('h1') //quando é pra buscar elemento nao precisa do await
-    await expect (title).toContainText('Olá, papito!')
+    const titulo = page.locator('h1') //quando é pra buscar elemento nao precisa do await
+    await expect (titulo).toContainText('Olá, papito!')
 
      //await page.waitForTimeout(3000)
 
